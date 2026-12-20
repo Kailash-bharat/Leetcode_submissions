@@ -23,6 +23,7 @@ My Submissions in Leetcode platform
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2747-count-zero-request-servers](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/2747-count-zero-request-servers) |
@@ -266,6 +267,7 @@ My Submissions in Leetcode platform
 | [1021-remove-outermost-parentheses](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -363,4 +365,8 @@ My Submissions in Leetcode platform
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1201-ugly-number-iii) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
