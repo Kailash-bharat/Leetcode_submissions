@@ -95,6 +95,7 @@ My Submissions in Leetcode platform
 | [0343-integer-break](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0343-integer-break) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -127,6 +128,7 @@ My Submissions in Leetcode platform
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1386-cinema-seat-allocation) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -165,6 +167,7 @@ My Submissions in Leetcode platform
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [0802-find-eventual-safe-states](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0802-find-eventual-safe-states) |
 | [1267-count-servers-that-communicate](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1992-find-all-groups-of-farmland) |
@@ -172,6 +175,7 @@ My Submissions in Leetcode platform
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [0802-find-eventual-safe-states](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0994-rotting-oranges) |
 | [1267-count-servers-that-communicate](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1267-count-servers-that-communicate) |
