@@ -188,6 +188,7 @@ My Submissions in Leetcode platform
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0802-find-eventual-safe-states) |
+| [1791-find-center-of-star-graph](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
