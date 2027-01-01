@@ -148,6 +148,7 @@ My Submissions in Leetcode platform
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -399,4 +400,8 @@ My Submissions in Leetcode platform
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kailash-bharat/Leetcode_submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
